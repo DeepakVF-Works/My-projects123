@@ -1,4 +1,4 @@
-# Deepak V F
+# DEEPAK VF
 
 Third-year B.Tech CSE (Artificial Intelligence and Machine Learning) student at SRM Institute of Science and Technology, Tiruchirappalli.
 
