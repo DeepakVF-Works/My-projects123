@@ -6,6 +6,10 @@ I build machine learning and audio-processing projects in Python, and I like rep
 
 ## Selected projects
 
+### [SimDNA](https://github.com/My-projects123/SimDNA)
+Simulation framework for DNA computing that solves the Hamiltonian Path problem by encoding graph nodes as DNA strands and filtering out invalid paths. I am a co-author of the [IEEE conference paper](https://doi.org/10.1109/ICIMRBE70745.2026.11710003) (ICIMRBE 2026).
+`Python` `React` `TypeScript` `SQLite`
+
 ### [GlucoNet](https://github.com/My-projects123/GlucoNet-Diabetes-ANN)
 Diabetes risk ranking with a small neural network, built with a teammate. Preprocessing is fitted on training folds only to prevent data leakage, and the model is compared with logistic regression and random forest baselines. ROC-AUC is 0.834 across 50 cross-validation splits, on par with the baselines. Includes a web demo and tests.
 `Python` `scikit-learn`
@@ -28,7 +32,7 @@ EV charging station booking app with user accounts, station search and bookings.
 
 ## Tools
 
-**Languages:** Python, JavaScript, HTML/CSS
+**Languages:** Python, JavaScript, TypeScript, HTML/CSS
 **Machine learning and data:** scikit-learn, NumPy, SciPy, ONNX Runtime
-**Web:** FastAPI, Streamlit, Express
+**Web:** React, FastAPI, Streamlit, Express
 **Testing and version control:** pytest, Git
