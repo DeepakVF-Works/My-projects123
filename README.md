@@ -11,7 +11,7 @@ Diabetes risk ranking with a small neural network, built with a teammate. Prepro
 `Python` `scikit-learn`
 
 ### [AEGIS-COM](https://github.com/My-projects123/AEGIS)
-Proof of concept for clearer speech in noisy environments. It analyses audio every 16 ms, detects sudden loud events, and switches its enhancement mode automatically. On a synthetic test scene, SI-SNR rose from about 5.4 to 8.1 dB.
+Proof of concept for clearer speech in noisy environments. It analyses audio every 16 ms, detects sudden loud events, and switches its enhancement mode automatically. On a synthetic test scene, it improved SNR from 0.2 to 6.0 dB, with a small loss in measured intelligibility (STOI 0.78 to 0.74).
 `Python` `SciPy` `ONNX Runtime` `FastAPI` `Streamlit`
 
 ### [Finite Automata Validators](https://github.com/My-projects123/FLA-Task2-Finite-Automata-Validators)
